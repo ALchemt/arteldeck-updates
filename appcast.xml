@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ArtelDeck</title>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Fri, 11 Dec 2026 22:51:39 +0300</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Первый выпуск через ленту обновлений. Автономия в три уровня, имена агентов, роли, аккаунты и флажок бодрствования. Подробности в «Что нового».
+]]></description>
+            <enclosure url="https://alchemt.github.io/arteldeck-updates/ArtelDeck-1.1.0-2.zip" length="29181135" type="application/octet-stream" sparkle:edSignature="63RFUHGgZ79foScmY+m2oFuTDjoTWJW8wS2k+16iwhv6BJg0uhXLhxyWExxGyhWktGKtmFoOMbVzVte/+Fw9CQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: dDUmE9xxNynWPOkwkFb7WzZ8OhT6ydaqwlCDxdC4hqyds+RX5kK7ac7bTBwyyZzGpemTpeY5y5mbdT+mMEKMAw==
+length: 1449
+-->
