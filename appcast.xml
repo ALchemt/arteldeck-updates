@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ArtelDeck</title>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Sat, 19 Dec 2026 02:09:46 +0300</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[ArtelDeck 1.2.1
+19 декабря 2026
+
+• ArtelDeck проверяет обновления каждый час и сам предлагает их установить.
+• Обновиться можно сразу или позже: тогда версия встанет, когда вы закроете приложение.
+• Если агенты заняты, ArtelDeck предупредит, что перезапуск прервёт их работу.
+• Заметки о новых версиях стали короче и проще.
+]]></description>
+            <enclosure url="https://alchemt.github.io/arteldeck-updates/ArtelDeck-1.2.1-5.zip" length="30696660" type="application/octet-stream" sparkle:edSignature="xs8RE9EyCWbWbVWM7ywyo68+b/5yiEZRSKEpis6w8hK3VZu3kEx3ZLOF56iUf6xBRv8Q/i1CogU4kPZPDgRjBA=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Fri, 18 Dec 2026 21:49:22 +0300</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -15,14 +32,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description sparkle:format="plain-text"><![CDATA[ArtelDeck 1.2.0
 18 декабря 2026
 
-• Мастер первого запуска помогает подключить нейросеть и открыть первый проект. К мастеру можно вернуться из настроек агентов. Подсказки по кнопке «?» доступны в Доске, Почте, Изменениях, Агентах и Навыках.
-• Основную нейросеть можно выбрать для приложения и отдельно для проекта. Если выбрана Antigravity, она может работать бригадиром или ревьюером.
-• «Свежая сессия с ролью» открывает новый чат в той же панели с сохранением роли и правил проекта. Координатор может передать свободному исполнителю следующую задачу с её рабочей папкой.
-• Ревьюер может запустить сборку или тесты в отдельной копии проекта. Результат виден в карточке задачи.
-• После перезапуска панели агентов открываются по очереди. Antigravity восстанавливает сохранённый разговор по ID. Если ID неизвестен, ArtelDeck может продолжить последний чат исходной папки и сообщит об этом в шапке.
-• В окне лимитов можно переключать аккаунты и сравнивать их в одной таблице. ArtelDeck также показывает лимиты, которые сообщает Antigravity CLI.
-• Codex снова видит доску, почту и память проекта. ArtelDeck подбирает инструменты MCP по роли агента. Для Gemini CLI доступны настройка автосжатия и команда ручного сжатия в шапке панели.
-• Кнопка «+» и меню терминалов находятся справа рядом с раскладкой панелей.
+• Мастер первого запуска поможет подключить нейросеть и открыть проект.
+• Свежая сессия с ролью: новый чат в той же панели, роль и правила на месте.
+• Antigravity может работать бригадиром и ревьюером.
+• Лимиты всех аккаунтов видны в одной таблице.
+• Codex снова видит доску, почту и память проекта.
 ]]></description>
             <enclosure url="https://alchemt.github.io/arteldeck-updates/ArtelDeck-1.2.0-4.zip" length="30667559" type="application/octet-stream" sparkle:edSignature="PPFoeA/yMk1hb6EhJkKangqlBaqOcfl/GXII6i7PhZA8zJ+KPEOE0yFbtyKfykisNMOPFMMY8TkeNlKqv8h3Ag=="/>
         </item>
@@ -40,6 +54,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1RfBeJMpqdnb0u8jFAu2EqTQ/zqlXHv+QIc+EzZ+R0UQP2iSix/h4eDPqFX4P0jP8/+5W+sstUX5p0zPC2vpAQ==
-length: 4483
+edSignature: AZFussv1YeyYQmKI+3thxdnzfg0pKstwkCf4HDIHLamxlI6N5/cKi6QUMlMOKKlCcPv3F+EA7xso6R5KXwIxAQ==
+length: 4060
 -->
